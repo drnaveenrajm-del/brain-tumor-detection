@@ -1,0 +1,1 @@
+Add Training and Testing folders with glioma, meningioma, notumor, and pituitary subfolders.

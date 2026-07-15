@@ -1,0 +1,1 @@
+The trained file brain_tumor_model.keras will appear here after training.
